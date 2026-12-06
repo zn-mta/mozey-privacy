@@ -182,8 +182,14 @@
   standardized and converted to the same kind of keyed hash in memory, then compared with the numbers of people who have chosen to
   be discoverable. Mozey returns only the matching accounts and does not keep the phone numbers you sent, their hashes, or a copy of
   your address book. People who are not discoverable, or who are not on Mozey, are never revealed — they simply do not appear.
-  Contact numbers are not sent to Prelude. Matching happens only when you tap to start it; Mozey does not upload your contacts in
-  the background. Following anyone you find is always your choice.</p>
+  Contact numbers are not sent to Prelude. Matching starts only when you choose to use it. After that, Mozey may check your contacts again while you are using the app — for
+  example, when you open Find Friends — so your suggestions stay up to date; it does not check your contacts when the app is not
+  in use. To avoid repeating these checks, Mozey keeps the matches it finds on your iPhone for up to 24 hours: which of your
+  contacts matched which Mozey account, with that account's username, profile photo, and whether it is private. This record does
+  not include your contacts' phone numbers or names, is excluded from device backups, and cannot be read while your iPhone is
+  locked. As a result, a change someone makes to their discoverability may take up to 24 hours to appear in your suggestions. Mozey
+  deletes this record when you sign out, when you switch accounts, or when it detects that you have turned off its Contacts
+  access.. Following anyone you find is always your choice.</p>
     <p><strong>Protection against abuse.</strong> Find Friends and phone verification are available only to signed-in accounts and
   are protected by Firebase App Check, which helps confirm that requests come from the genuine Mozey app (Section 8). Mozey limits how
   many contacts each account can check per day and how often codes can be sent to each account, to each number, and across Mozey as a
